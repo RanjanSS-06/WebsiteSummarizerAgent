@@ -1,0 +1,5 @@
+pydantic-ai-slim[groq,mcp]
+fastmcp
+mcp-server-fetch
+python-dotenv
+streamlit
