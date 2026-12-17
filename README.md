@@ -1,5 +1,7 @@
 # Website Summarizer Agent
 
+[Open the live app](https://websitesummarizeragent-hdptwagkfdlyvdgxhovkrt.streamlit.app/)
+
 A beginner-friendly website reading project based on the class notes. It combines a Streamlit interface, a PydanticAI agent using Groq, and the MCP Fetch server to read public web pages.
 
 ## What it does
